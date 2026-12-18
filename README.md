@@ -187,3 +187,6 @@ install.sh                    instalador
 
 ### Specs de plataformas
 Medidas e limites de Instagram, TikTok, YouTube, Meta Ads e Google Ads ficam em `core/platform-specs/`, com a data em que foram conferidos. Quando a data passa de 60 dias, a skill confere de novo antes de produzir. Valores marcados com ⚠ divergem entre fontes e entram no checklist para você confirmar no app.
+
+## Licença
+[MIT](LICENSE): use, copie, modifique e distribua à vontade, mantendo o aviso de copyright e de licença.
